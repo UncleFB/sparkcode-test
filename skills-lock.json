@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "skills": {
+    "git-commit": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "computedHash": "2607fc60629b82b257136dd2a7a373f0a4466c0b49df7746d845d59313c99b21"
+    },
+    "tech-research": {
+      "source": "git@git.comacsw.cc:AGENT/agent-skills.git",
+      "sourceType": "git",
+      "computedHash": "4db0e3843f71b2a2f67837384deb21ec9b16b68db7094f5bdd23ddef383f3867"
+    }
+  }
+}

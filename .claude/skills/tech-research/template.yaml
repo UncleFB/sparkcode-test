@@ -1,0 +1,78 @@
+# 技术调研文档模板
+# 简化版模板，仅包含核心章节和变量插槽
+
+sections:
+  # 标题部分
+  - name: header
+    title: "# {{tech_name}} 技术调研报告"
+    type: markdown
+    required: true
+  
+  # 1. 概述
+  - name: overview
+    title: "## 1. 概述"
+    type: section
+    required: true
+    subsections:
+      - name: background
+        title: "### 1.1 调研背景"
+        placeholder: "{{background}}"
+        required: true
+      - name: objectives
+        title: "### 1.2 调研目标"
+        placeholder: "{{objectives}}"
+        required: true
+      - name: scope
+        title: "### 1.3 调研范围"
+        placeholder: "{{scope}}"
+        required: true
+  
+  # 2. 选型对比
+  - name: comparison
+    title: "## 2. 选型对比"
+    type: table
+    required: true
+    headers: ["维度", "{{tech_1}}", "{{tech_2}}", "{{tech_3}}"]
+    rows:
+      - ["性能", "{{perf_1}}", "{{perf_2}}", "{{perf_3}}"]
+      - ["可扩展性", "{{scale_1}}", "{{scale_2}}", "{{scale_3}}"]
+      - ["复杂度", "{{complex_1}}", "{{complex_2}}", "{{complex_3}}"]
+      - ["社区支持", "{{community_1}}", "{{community_2}}", "{{community_3}}"]
+      - ["成本", "{{cost_1}}", "{{cost_2}}", "{{cost_3}}"]
+      - ["成熟度", "{{maturity_1}}", "{{maturity_2}}", "{{maturity_3}}"]
+  
+  # 3. 核心原理
+  - name: core_principles
+    title: "## 3. 核心原理"
+    type: section
+    required: true
+    placeholder: "{{core_principles}}"
+  
+  # 4. 实践方案
+  - name: practice_plan
+    title: "## 4. 实践方案"
+    type: section
+    required: true
+    placeholder: "{{practice_plan}}"
+  
+  # 5. 风险评估
+  - name: risk_assessment
+    title: "## 5. 风险评估"
+    type: section
+    required: true
+    placeholder: "{{risk_assessment}}"
+  
+  # 6. 结论与建议
+  - name: conclusion
+    title: "## 6. 结论与建议"
+    type: section
+    required: true
+    placeholder: "{{conclusion}}"
+  
+  # 7. 参考资料
+  - name: references
+    title: "## 7. 参考资料"
+    type: section
+    required: false
+    placeholder: "{{references}}"
+
